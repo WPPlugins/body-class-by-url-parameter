@@ -1,7 +1,7 @@
 === Body Class By URL Parameter ===
 Contributors: giuse
 Stable tag: 0.0.2
-Tested up to: 7.2
+Tested up to: 6.4
 Requires at least: 4.6
 Tags: body class, custom CSS by URL
 Requires PHP: 5.6
