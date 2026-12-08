@@ -1,8 +1,7 @@
 === Body Class By URL Parameter ===
 Contributors: giuse
-Donate link: buymeacoffee.com/josem
-Stable tag: 0.0.1
-Tested up to: 6.3
+Stable tag: 0.0.2
+Tested up to: 7.2
 Requires at least: 4.6
 Tags: body class, custom CSS by URL
 Requires PHP: 5.6
@@ -37,3 +36,9 @@ In the example above you hide all the elements that have the class .disable-for-
 This is just an example. You can use it to create different styles depending on whatever query arguments are included in the URL.
 
 The use of this plugin requires that you have at least basic CSS skills and you know where to put your custom CSS. All other users will not be able to take advantage of this plugin.
+
+= 0.0.2 =
+* Checked WordPress 6.4
+
+= 0.0.1 =
+*Initial release
